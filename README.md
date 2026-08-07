@@ -109,7 +109,7 @@ Acredito que a **combinação de habilidades técnicas com soft skills** é fund
 
 ### ⭐ Gostou do meu perfil? Considere me seguir!
 
-[![GitHub Followers](https://img.shields.io/github/followers/JoaoRalioRibeiro?style=social)](https://github.com/JoaoLucasRalioRibeiro)
+[![GitHub Followers](https://img.shields.io/github/followers/JoaoLucasRalioRibeiro?style=social)](https://github.com/JoaoLucasRalioRibeiro)
 
 **Obrigado pela visita! 😁**
 
