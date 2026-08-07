@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-lucas-ralio-ribeiro-b2b753350?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BnIz512H6Q9WwHWjcqAg8Uw%3D%3D)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JoaoRalioRibeiro)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JoaoLucasRalioRibeiro)
 
 </div>
 
@@ -93,7 +93,7 @@ Estou sempre aberto para **networking**, **colaborações** e **oportunidades** 
 
 📧 **Email**: jlralioribeiro@gmail.com  
 💼 **LinkedIn**: [linkedin.com](https://www.linkedin.com/in/jo%C3%A3o-lucas-ralio-ribeiro-b2b753350?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BnIz512H6Q9WwHWjcqAg8Uw%3D%3D)  
-🐱 **GitHub**: [github.com](https://github.com/JoaoRalioRibeiro)
+🐱 **GitHub**: [github.com](https://github.com/JoaoLucasRalioRibeiro)
 
 ---
 
